@@ -21,7 +21,7 @@ MedLesionVQA consists of 12K in-house volunteer images (never publicly leaked) a
 ## How to download the dataset
 The dataset is split into two parts: Test set and Validation set. Test set has 18344 question–answer pairs, while Validation set has 1499 question–answer pairs. 
 
-To download the dataset, please send an email to dely-yu@qq.com. Your application should include: 
+To download the dataset, please send an email to `xiaohefankui@bytedance.com`. Your application should include: 
 * Your name and affiliation. 
 * The reason for applying for the dataset. 
 * Contact information.
@@ -37,7 +37,8 @@ We use [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) to evaluate the 
 
 ## Contact
 * Deli Yu: dely-yu@qq.com
-* Kai Wu: wukai@bytedance.com
+* Kai Wu: wukaiwork@gmail.com
+* Shengzhi Wang: 2311806@tongji.edu.cn
 * Haihua Yang: yanghaihua@bytedance.com
 
 ## License
