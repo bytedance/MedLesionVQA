@@ -26,7 +26,7 @@ To download the dataset, please send an email to dely-yu@qq.com. Your applicatio
 * The reason for applying for the dataset. 
 * Contact information.
 
-Important: * The dataset must not be used for activities that may be harmful, unethical, or illegal. Unauthorized distribution, redistribution, or misuse of the dataset will be subject to legal action.
+Important: The dataset must not be used for activities that may be harmful, unethical, or illegal. Unauthorized distribution, redistribution, or misuse of the dataset will be subject to legal action.
 
 ## How to evaluate
 We use [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) to evaluate the existing MLLMs on MedLesionVQA. 
