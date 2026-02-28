@@ -21,12 +21,12 @@ MedLesionVQA consists of 12K in-house volunteer images (never publicly leaked) a
 ## How to download the dataset
 The dataset is split into two parts: Test set and Validation set. Test set has 18344 question–answer pairs, while Validation set has 1499 question–answer pairs. 
 
-Please email to dely-yu@qq.com for the dataset. The application should contain: 
+To download the dataset, please send an email to dely-yu@qq.com. Your application should include: 
 * Your name and affiliation. 
 * The reason for applying for the dataset. 
 * Contact information.
 
-You will receive the dataset within 2 days.
+Important: By downloading this dataset, you agree to the terms and conditions specified below. Unauthorized distribution, redistribution, or misuse of the dataset will be subject to legal action.
 
 ## How to evaluate
 We use [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) to evaluate the existing MLLMs on MedLesionVQA. 
@@ -43,6 +43,17 @@ We use [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) to evaluate the 
 ## License
 
 The dataset is licensed under the CC BY NC 4.0 License. You are free to use the dataset for non-commercial purposes, provided that you give appropriate credit to the original authors.
+
+
+Redistribution of the dataset, or any part of it, is strictly prohibited without prior written consent from the original authors.
+
+* The dataset should not be used for commercial purposes under any circumstances.
+
+* The dataset must not be shared with third parties or made publicly available.
+
+* The dataset must not be used for activities that may be harmful, unethical, or illegal.
+
+* By agreeing to the license, you acknowledge and agree to comply with these terms.
 
 ## Citation
 Bibtex
