@@ -26,7 +26,7 @@ To download the dataset, please send an email to dely-yu@qq.com. Your applicatio
 * The reason for applying for the dataset. 
 * Contact information.
 
-Important: By downloading this dataset, you agree to the terms and conditions specified below. Unauthorized distribution, redistribution, or misuse of the dataset will be subject to legal action.
+Important: * The dataset must not be used for activities that may be harmful, unethical, or illegal. Unauthorized distribution, redistribution, or misuse of the dataset will be subject to legal action.
 
 ## How to evaluate
 We use [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) to evaluate the existing MLLMs on MedLesionVQA. 
@@ -42,18 +42,7 @@ We use [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) to evaluate the 
 
 ## License
 
-The dataset is licensed under the CC BY NC 4.0 License. You are free to use the dataset for non-commercial purposes, provided that you give appropriate credit to the original authors.
-
-
-Redistribution of the dataset, or any part of it, is strictly prohibited without prior written consent from the original authors.
-
-* The dataset should not be used for commercial purposes under any circumstances.
-
-* The dataset must not be shared with third parties or made publicly available.
-
-* The dataset must not be used for activities that may be harmful, unethical, or illegal.
-
-* By agreeing to the license, you acknowledge and agree to comply with these terms.
+The dataset is licensed under the CC BY NC 4.0 License. You are free to use the dataset for non-commercial purposes, provided that you give appropriate credit to the original authors. The dataset should not be used for commercial purposes under any circumstances. By agreeing to the license, you acknowledge and agree to comply with these terms. 
 
 ## Citation
 Bibtex
