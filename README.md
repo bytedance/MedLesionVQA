@@ -1,22 +1,23 @@
 # MedLesionVQA: A Multimodal Benchmark Emulating Clinical Visual Diagnosis for Body Surface Health
 
-[**🌐 Homepage**]() | [**🏆 Leaderboard**]() | [**🤗 huggingface**]() | [**📖 arXiv**]() 
+[**🌐 Homepage**]() | [**🏆 Leaderboard**]() | [**⏬ Download**]() | [**📖 arXiv**]() 
 
 ## 🔔News
-
-- **🔥[2026-03-01]: We release the evaluation code and datasets of MedLesionVQA, welcome all submissions and look forward to your participation! 😆**
+- **🔥[Coming soon]: welcome all submissions and look forward to your participation! 😆**
+- **🔥[2026-03-01]: We release the evaluation code and datasets of MedLesionVQA**
 
 
 ## Introduction
+![Image](src/main_figure.png)
+
 Body-surface health conditions, spanning diverse clinical departments, represent some of the most frequent diagnostic scenarios and a primary target for medical multimodal large language models (MLLMs). Yet existing medical benchmarks are either built from publicly available sources with limited expert curation or focus narrowly on disease classification, failing to reflect the stepwise recognition and reasoning processes physicians follow in real practice. 
 
 To address this gap, we introduce MedLesionVQA, the first benchmark explicitly designed to evaluate MLLMs on the visual diagnostic workflow for body-surface conditions in large scale. All questions are derived from authentic clinical visual diagnosis scenarios and verified by medical experts with over 20 years of experience, while the data are drawn from 10k+ real patient visits, ensuring authenticity, clinical reality and diversity. 
 
 ![Image](src/annotation_procedure.png)
 
-MedLesionVQA consists of 12K in-house volunteer images (never publicly leaked) and 19K expert-verified question–answer pairs, with fine-grained annotations of 94 lesion types, 110 body regions, and 96 diseases. We evaluate 20+ state-of-the-art MLLMs against human physicians: the best model reaches 56.2% accuracy, far below primary physicians (61.4%) and senior specialists (73.2%). These results expose the persistent gap between MLLMs and clinical expertise, underscoring the need for the multimodal benchmarks to drive trustworthy medical AI.
+MedLesionVQA consists of 12K in-house images (never publicly leaked) and 19K expert-verified question–answer pairs, with fine-grained annotations of 94 lesion types, 110 body regions, and 96 diseases. We evaluate 20+ state-of-the-art MLLMs against human physicians: the best model reaches 56.2% accuracy, far below primary physicians (61.4%) and senior specialists (73.2%). These results expose the persistent gap between MLLMs and clinical expertise, underscoring the need for the multimodal benchmarks to drive trustworthy medical AI.
 
-![Image](src/main_figure.png)
 
 ## How to download the dataset
 The dataset is split into two parts: Test set and Validation set. Test set has 18344 question–answer pairs, while Validation set has 1499 question–answer pairs. 
@@ -32,8 +33,6 @@ Important: The dataset must not be used for activities that may be harmful, unet
 We use [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) to evaluate the existing MLLMs on MedLesionVQA. 
 
 ![Image](src/results.png)
-
-## Acknowledge
 
 ## Contact
 * Deli Yu: dely-yu@qq.com
